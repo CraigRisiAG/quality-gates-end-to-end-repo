@@ -23,6 +23,12 @@
 			<id>artifactory-broadcom-sv</id>
 			<name>artifactory-broadcom</name>
 			<url>https://packages.broadcom.com/artifactory/sv</url>
+			<releases>
+				<enabled>false</enabled>
+			</releases>
+			<snapshots>
+				<enabled>false</enabled>
+			</snapshots>
 		</repository>
 	</repositories>
 
@@ -35,7 +41,7 @@
 		<serenity.spring.version>2.0.69</serenity.spring.version>
         <serenity.cucumber.version>1.0.21</serenity.cucumber.version>
         <cucumber.version>4.2.0</cucumber.version>
-        <selenium.version>3.141.59</selenium.version>
+        <selenium.version>4.15.0</selenium.version>
         <tags></tags>
         <parallel.tests>1</parallel.tests>
         <webdriver.driver>firefox</webdriver.driver>
@@ -51,6 +57,13 @@
       			<groupId>org.junit</groupId>
       			<artifactId>junit-bom</artifactId>
       			<version>5.5.2</version>
+      			<type>pom</type>
+      			<scope>import</scope>
+    		</dependency>
+    		<dependency>
+      			<groupId>org.seleniumhq.selenium</groupId>
+      			<artifactId>selenium-bom</artifactId>
+      			<version>4.15.0</version>
       			<type>pom</type>
       			<scope>import</scope>
     		</dependency>
@@ -105,6 +118,7 @@
 		<dependency>
 			<groupId>mysql</groupId>
 			<artifactId>mysql-connector-java</artifactId>
+			<version>8.0.33</version>
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>
@@ -144,6 +158,7 @@
 		<dependency>
         	<groupId>javax.xml.bind</groupId>
         	<artifactId>jaxb-api</artifactId>
+        	<version>2.3.1</version>
 		</dependency>
 		<dependency>
     		<groupId>com.github.javafaker</groupId>
@@ -161,6 +176,7 @@
    		<dependency>
       		<groupId>org.apache.activemq</groupId>
       		<artifactId>artemis-jms-client</artifactId>
+      		<version>2.25.0</version>
    		</dependency>
    		<dependency> 
         	<groupId>com.fasterxml.jackson.core</groupId> 
